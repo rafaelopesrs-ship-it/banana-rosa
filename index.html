@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banana Rosa · Agenda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#8F1A3D">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Banana Rosa">
+</head>
+<body>
+<main id="app"></main>
+
+<nav class="nav" aria-label="Navegação principal">
+  <button type="button" data-tab="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button>
+  <button type="button" data-tab="agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg><span>Agenda</span></button>
+  <button type="button" id="novoBtn" class="fab" aria-label="Novo agendamento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button type="button" data-tab="clientes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Clientes</span></button>
+  <button type="button" data-tab="financeiro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Financeiro</span></button>
+  <button type="button" data-tab="mais"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>Mais</span></button>
+</nav>
+
+<div class="toast" id="toast" hidden><span id="toastTxt"></span><button type="button" id="toastBtn">Desfazer</button></div>
+
+<div class="sheet" id="sheetMsg" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="sTitulo">
+    <h3 id="sTitulo">Mensagem para a cliente</h3>
+    <div class="meta" id="sPara"></div>
+    <div class="tabs"><button type="button" id="t1" class="on">Confirmação</button><button type="button" id="t2">Lembrete do dia</button></div>
+    <div class="chat"><div class="bubble"><span id="txt"></span><small id="hr"></small></div></div>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+    <button type="button" class="close" id="fecharMsg">Fechar</button>
+  </div>
+</div>
+
+<div class="sheet" id="sheetDet" hidden>
+  <div class="panel" role="dialog" aria-modal="true"><div id="detConteudo"></div></div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/store.js"></script>
+<script src="js/calc.js"></script>
+<script src="js/msgs.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/agenda.js"></script>
+<script src="js/clientes.js"></script>
+<script src="js/servicos.js"></script>
+<script src="js/financeiro.js"></script>
+<script src="js/whatsapp.js"></script>
+<script src="js/fidelidade.js"></script>
+<script src="js/relatorios.js"></script>
+<script src="js/configuracoes.js"></script>
+<script src="js/horarios.js"></script>
+<script src="js/mais.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pwa.js"></script>
+</body>
+</html>
